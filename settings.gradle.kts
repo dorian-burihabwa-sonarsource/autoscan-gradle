@@ -13,3 +13,4 @@ plugins {
 
 rootProject.name = "autoscan-gradle"
 include("app")
+include("app-override")
