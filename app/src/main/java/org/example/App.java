@@ -3,12 +3,20 @@
  */
 package org.example;
 
-public class App {
-    public String getGreeting() {
-        return "Hello World!";
-    }
+import com.google.common.base.Optional;
 
-    public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
-    }
+public class App {
+  public String getGreeting() {
+    return "Hello World!";
+  }
+
+  Optional<String> maybe(String value) {
+    return Optional.of(value);
+  }
+
+  public static void main(String[] args) {
+    System.out.println(new App().getGreeting());
+  }
+
+
 }
